@@ -29,6 +29,11 @@
     "react-jss": "^10.10.0",
     "typescript": "^7.0.2"
   },
+  "overrides": {
+    "node-gyp": "^13.2.0",
+    "css-what": "^8.1.0",
+    "minimatch@>=7.4.0": "^11.0.12"
+  },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
     "core-js@3.50.0": true,
