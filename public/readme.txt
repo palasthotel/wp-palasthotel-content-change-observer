@@ -5,7 +5,7 @@ Tags: sync, multisite, content, developer, wp-cli
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -66,6 +66,11 @@ Yes. `content_observer_add_modification( Modification::build( $id, 'my-type' )->
 Security release. A site without an API key no longer accepts requests from other sites - set a key under Content Change Observer → Settings before updating if the field is empty.
 
 == Changelog ==
+
+= 2.0.1 =
+**Bug Fixes**
+* **cli:** drop ping --url option that conflicts with WP-CLI global argument (#34) (668b474)
+* **deps:** resolve Dependabot alerts in build tooling, test up to WP 7.2 (45b8567)
 
 = 2.0.0 =
 **⚠ BREAKING CHANGES**
