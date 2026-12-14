@@ -13,16 +13,12 @@ class CLI {
 	 *
 	 * ## OPTIONS
 	 *
-	 * [--url=<url>]
-	 * : ping site with url
-	 *
 	 * [--site_id=<site_id>]
 	 * : ping site with id
 	 *
 	 * ## EXAMPLES
 	 *
 	 *   wp content-observer ping
-	 *   wp content-observer ping --url=https://domain.de/
 	 *   wp content-observer ping --site_id=1
 	 *
 	 * @when after_wp_load
