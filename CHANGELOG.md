@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.1](https://github.com/palasthotel/wp-palasthotel-content-change-observer/compare/v2.0.0...v2.0.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **cli:** drop ping --url option that conflicts with WP-CLI global argument ([#34](https://github.com/palasthotel/wp-palasthotel-content-change-observer/issues/34)) ([668b474](https://github.com/palasthotel/wp-palasthotel-content-change-observer/commit/668b47490c41e7736548eddde062ded5c059bd10))
+* **deps:** resolve Dependabot alerts in build tooling, test up to WP 7.2 ([45b8567](https://github.com/palasthotel/wp-palasthotel-content-change-observer/commit/45b8567dbe87737db05de8e507a3a9a06518e8eb))
+
 ## [2.0.0](https://github.com/palasthotel/wp-palasthotel-content-change-observer/compare/v1.2.4...v2.0.0) (2026-11-03)
 
 
