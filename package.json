@@ -21,13 +21,13 @@
   },
   "devDependencies": {
     "@cyclonedx/webpack-plugin": "5.3.3",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@wordpress/api-fetch": "^8.4.1",
     "@wordpress/element": "^10.4.1",
     "@wordpress/scripts": "^38.0.1",
     "date-fns": "^4.4.0",
     "react-jss": "^10.10.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "node-gyp": "^13.2.0",
